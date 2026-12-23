@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "AnimalTwentyOne",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "src/AnimalTwentyOne", "--launch-profile", "AnimalTwentyOne", "--no-launch-browser"],
+      "port": 5095
+    }
+  ]
+}

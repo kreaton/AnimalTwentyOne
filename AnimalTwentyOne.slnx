@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AnimalTwentyOne/AnimalTwentyOne.csproj" />
+  <Project Path="tests/AnimalTwentyOne.EngineTests/AnimalTwentyOne.EngineTests.csproj" />
+</Solution>
